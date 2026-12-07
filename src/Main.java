@@ -1,7 +1,19 @@
 public class Main
 {
+    // GCD
+    public static int gcd(int a, int b){
+        while(a>0 && b>0 ){
+            if(a>b) a=a%b;
+            else b=b%a;
+        }
+        if(a==0) return b;
+        return a;
+    }
+
     public static void main(String[] args) {
-        int n = 36;
+        int n1 = 100;
+        int n2 = 10;
+        System.out.println(gcd(n1,n2));
 //        count of sum of numbers
 //        int count=0;
 //        while(n>0){
@@ -58,6 +70,8 @@ public class Main
 //        for(int i=1;i<=n;i++){
 //            if(n%i==0) System.out.print(i+" ");
 //        }
+
+
 
     }
 
